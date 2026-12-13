@@ -1,8 +1,14 @@
-# Hi, I'm Thanh
+<p align="center"><img src="welcome.webp" width="720" alt="Welcome to my GitHub profile"></p>
 
-I build AI agents and the tools they run on.
+i love code and agents that actually ship
 
-- Latest project: [Twinport](https://github.com/ducvuathuduc/twinport)
-- [GatherGO](https://gathergo.studio)
+> 「バグは仕様です。たぶん。」
+> (It's not a bug, it's a feature. Probably.)
 
+---
 
+check out my latest project: [Twinport](https://github.com/ducvuathuduc/twinport) 🔥 HOT
+
+and my latest app: [GatherGO](https://gathergo.studio) 🔥 HOT
+
+---
