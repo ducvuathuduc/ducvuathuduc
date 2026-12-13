@@ -3,12 +3,11 @@
 i love code and agents that actually ship
 
 > 「バグは仕様です。たぶん。」
-> (It's not a bug, it's a feature. Probably.)
 
 ---
 
 check out my latest project: [Twinport](https://github.com/ducvuathuduc/twinport) 🔥 HOT
 
-and my latest app: [GatherGO](https://gathergo.studio) 🔥 HOT
+and my studio: [VTech Studio](https://vtechstudio.tech) 🔥 HOT
 
 ---
